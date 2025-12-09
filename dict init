@@ -1,0 +1,9 @@
+# Write code below 💖
+Fish_Market = {'artist': 'Joachim Beuckelaer', 'period': "16th Century", 'Date': 1568
+
+
+}
+print(Fish_Market)
+print(Fish_Market.keys())
+print(Fish_Market.values())
+print(Fish_Market.items())
